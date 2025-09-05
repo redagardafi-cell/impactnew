@@ -1,0 +1,150 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "disabled": true,
+      "settings": {
+        "collections": [],
+        "collections_per_row_mobile": "1",
+        "collections_per_row": 3,
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "featured_collection_YVrj4g": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "",
+        "products": [
+          "super-sale-v-neck-spaghetti-strap-bodysuit-compression-body-suits-open-crotch-shapewear-slimming-body-shaper-smooth-out-bodysuit"
+        ],
+        "full_width": true,
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_count": 6,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 3,
+        "subheading": "",
+        "title": "Collection",
+        "content": "",
+        "link_url": "",
+        "link_text": "Tout afficher",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "product_card_background": "",
+        "product_card_text_color": ""
+      }
+    },
+    "featured_product_7YtwW6": {
+      "type": "featured-product",
+      "blocks": {
+        "vendor_HTF3YF": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title_Vaf3tW": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "badges_LBbytK": {
+          "type": "badges",
+          "settings": {}
+        },
+        "price_d4nKY3": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "rating_Mdhdk8": {
+          "type": "rating",
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "separator_UfaehJ": {
+          "type": "separator",
+          "settings": {}
+        },
+        "description_Dyywwz": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "variant_picker_icrzKM": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_style": "block",
+            "swatch_selector_style": "swatch",
+            "variant_image_options": "",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector_ccm9dQ": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_jmUtL7": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": true,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "pickup_availability_k4afp4": {
+          "type": "pickup_availability",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor_HTF3YF",
+        "title_Vaf3tW",
+        "badges_LBbytK",
+        "price_d4nKY3",
+        "rating_Mdhdk8",
+        "separator_UfaehJ",
+        "description_Dyywwz",
+        "variant_picker_icrzKM",
+        "quantity_selector_ccm9dQ",
+        "buy_buttons_jmUtL7",
+        "pickup_availability_k4afp4"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "product": "super-sale-v-neck-spaghetti-strap-bodysuit-compression-body-suits-open-crotch-shapewear-slimming-body-shaper-smooth-out-bodysuit",
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_left",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "thumbnails",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_collection_YVrj4g",
+    "featured_product_7YtwW6"
+  ]
+}
